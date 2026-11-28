@@ -1,0 +1,139 @@
+# Known senders, by category. The pre-filter only keeps emails that match a sender domain
+# or a strong subject signal, so most of the mailbox never leaves the user's machine.
+# Contributions welcome: add domains, keep categories stable.
+
+categories:
+  airline:
+    - airfrance.fr
+    - airfrance.com
+    - infos-airfrance.com
+    - ticket-airfrance.com
+    - transavia.com
+    - ryanair.com
+    - ryanairemail.com
+    - easyjet.com
+    - vueling.com
+    - iberia.com
+    - volotea.com
+    - lufthansa.com
+    - klm.com
+    - britishairways.com
+    - tunisair.com.tn
+    - nouvelair.com
+    - airalgerie.dz
+    - royalairmaroc.com
+    - turkishairlines.com
+    - wizzair.com
+    - corsair.fr
+    - aircaraibes.com
+    - frenchbee.com
+  rail:
+    - sncf.com
+    - sncf-connect.com
+    - connect.sncf
+    - ouigo.com
+    - ouigo-news.com
+    - infos-ouigo.com
+    - pasngr.ouigo.com
+    - trainline.com
+    - thetrainline.com
+    - eurostar.com
+    - bahn.de
+    - renfe.com
+    - trenitalia.com
+  travel:
+    - airbnb.com
+    - booking.com
+    - expedia.com
+    - expedia.fr
+  payment:
+    - paypal.fr
+    - paypal.com
+    - klarna.fr
+    - klarna.com
+    - lydia-app.com
+    - stripe.com
+  bank:
+    - socgen.com
+    - notificationsclients.socgen.com
+    - boursobank.com
+    - bnpparibas.com
+    - creditagricole.fr
+    - lcl.fr
+    - caisse-epargne.fr
+    - banquepopulaire.fr
+    - revolut.com
+    - qonto.com
+    - n26.com
+  insurer:
+    - directassurance.fr
+    - axa.fr
+    - maif.fr
+    - macif.fr
+    - matmut.fr
+    - allianz.fr
+    - groupama.fr
+    - alan.com
+    - harmonie-mutuelle.fr
+  telecom:
+    - sfr.fr
+    - redbysfr.fr
+    - orange.fr
+    - free.fr
+    - bouyguestelecom.fr
+  energy:
+    - totalenergies.fr
+    - edf.fr
+    - engie.fr
+  merchant:
+    - amazon.fr
+    - amazon.com
+    - zalando.fr
+    - backmarket.com
+    - vinted.fr
+    - fnac.com
+    - cdiscount.com
+    - decathlon.fr
+  platform:
+    - stubhub.com
+    - viagogo.com
+    - leboncoin.fr
+  subscription:
+    - resamania.com
+    - fitnesspark.fr
+    - basic-fit.com
+    - netflix.com
+    - spotify.com
+  real_estate:
+    - notaires.fr
+  public:
+    - impots.gouv.fr
+    - dgfip.finances.gouv.fr
+    - ameli.fr
+
+# Subject lines that are worth reading whoever the sender is (notaries, agencies, landlords…).
+subject_signals:
+  - "rembours"
+  - "refund"
+  - "restitution"
+  - "séquestre"
+  - "sequestre"
+  - "dépôt de garantie"
+  - "depot de garantie"
+  - "résiliation"
+  - "resiliation"
+  - "cancellation"
+  - "retard"
+  - "delayed"
+  - "annul"
+  - "cancelled"
+  - "canceled"
+  - "avoir"
+  - "bon d'achat"
+  - "trop-perçu"
+  - "trop perçu"
+  - "régularisation"
+  - "modification de votre abonnement"
+  - "vous avez reçu un virement"
+  - "you received"
+  - "payment from"

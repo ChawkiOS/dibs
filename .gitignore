@@ -1,0 +1,27 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Secrets and personal data — never commit
+.env
+*.mbox
+*.sqlite3
+google_client_secret.json
+google_token.json
+credentials.json
+token.json
+.dibs/
+reports/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Personal notes
+dibs-ag.md

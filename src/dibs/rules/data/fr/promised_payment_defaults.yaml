@@ -1,0 +1,22 @@
+id: fr/promised_payment_defaults
+family: B
+label: "Échéances par défaut quand une promesse de paiement ne donne pas de délai"
+source_urls:
+  - https://www.legifrance.gouv.fr/   #  C. conso. L313-41 (séquestre, condition suspensive) — À VÉRIFIER — exact URL to fill in
+  - https://www.legifrance.gouv.fr/    #  Loi 89-462 art. 22 (dépôt de garantie) — À VÉRIFIER — exact URL to fill in
+last_verified: 2026-11-28
+verified: false
+grace_days: 7                   # tolerance after the due date before flagging "overdue"
+default_days:
+  merchant: 14
+  airline: 30
+  rail: 30
+  insurer: 30
+  telecom: 30
+  energy: 30
+  platform: 14
+  notary_escrow: 15             # L313-41: increased interest after 15 days — to confirm
+  landlord_deposit: 60          # 1 month if move-out inventory matches, else 2 months
+  bank: 14
+  public_body: 60
+  other: 30

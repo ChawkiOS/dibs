@@ -1,0 +1,10 @@
+id: fr/unused_ticket_taxes
+family: A
+kind: refund
+label: "Remboursement des taxes d'un billet d'avion non utilisé"
+source_urls:
+  - https://www.legifrance.gouv.fr/  #  C. conso. L224-66 s. — À VÉRIFIER — exact URL to fill in
+last_verified: 2026-11-28
+verified: false                 # article, delays and allowed fees still to confirm
+per_passenger: true
+amount_field: taxes_per_passenger

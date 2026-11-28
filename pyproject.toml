@@ -1,0 +1,38 @@
+[project]
+name = "dibs"
+version = "0.1.0"
+description = "Find the money that should come back to you, from your own emails. Local-first."
+authors = [
+    { name = "Chawki" }
+]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.14.0",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "typer>=0.29.3",
+]
+
+[project.optional-dependencies]
+gmail = [
+    "google-api-python-client>=2.202.0",
+    "google-auth-oauthlib>=1.5.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+dibs = "dibs.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

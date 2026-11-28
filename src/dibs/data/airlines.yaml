@@ -1,0 +1,90 @@
+# IATA airline code -> ISO country of the operating licence.
+# Used to decide whether a flight *arriving* in the EU from outside is covered by EC 261
+# (only "Community carriers" are). Codes shared by carriers licensed in different
+# countries are listed under `ambiguous` and lower the confidence of a verdict.
+# Sources: airlines' own legal notices. Verify before relying on an entry; PRs welcome.
+
+carriers:
+  # France
+  AF: FR   # Air France
+  TO: FR   # Transavia France
+  SS: FR   # Corsair
+  XK: FR   # Air Corsica
+  BF: FR   # French bee
+  TX: FR   # Air Caraïbes
+  UU: FR   # Air Austral
+  A5: FR   # HOP! / Air France HOP
+  # Benelux
+  KL: NL   # KLM
+  HV: NL   # Transavia (Netherlands)
+  OR: NL   # TUI fly Netherlands
+  SN: BE   # Brussels Airlines
+  TB: BE   # TUI fly Belgium
+  LG: LU   # Luxair
+  # Iberia
+  IB: ES   # Iberia
+  I2: ES   # Iberia Express
+  VY: ES   # Vueling
+  UX: ES   # Air Europa
+  V7: ES   # Volotea
+  NT: ES   # Binter
+  TP: PT   # TAP Air Portugal
+  # Germany / Austria / Switzerland
+  LH: DE   # Lufthansa
+  EW: DE   # Eurowings
+  DE: DE   # Condor
+  X3: DE   # TUIfly
+  OS: AT   # Austrian
+  LX: CH   # Swiss
+  WK: CH   # Edelweiss
+  2L: CH   # Helvetic
+  # Italy / Malta / Greece
+  AZ: IT   # ITA Airways
+  EN: IT   # Air Dolomiti
+  KM: MT   # KM Malta Airlines
+  A3: GR   # Aegean
+  OA: GR   # Olympic
+  # Nordics / Baltics
+  SK: SE   # SAS
+  AY: FI   # Finnair
+  DY: "NO" # Norwegian (quoted: YAML reads bare NO as false)
+  D8: SE   # Norwegian Air Sweden
+  FI: IS   # Icelandair
+  BT: LV   # airBaltic
+  # Ireland
+  EI: IE   # Aer Lingus
+  FR: IE   # Ryanair DAC
+  # Central / Eastern Europe
+  LO: PL   # LOT
+  OK: CZ   # Czech Airlines
+  RO: RO   # TAROM
+  FB: BG   # Bulgaria Air
+  W6: HU   # Wizz Air Hungary
+  W4: MT   # Wizz Air Malta
+  # Non-EU (listed so they are not mistaken for unknown)
+  BA: GB
+  VS: GB
+  LS: GB
+  BY: GB
+  RK: GB   # Ryanair UK
+  W9: GB   # Wizz Air UK
+  TK: TR
+  PC: TR
+  TU: TN   # Tunisair
+  BJ: TN   # Nouvelair
+  AT: MA   # Royal Air Maroc
+  AH: DZ   # Air Algérie
+  MS: EG
+  EK: AE
+  QR: QA
+  EY: AE
+  AA: US
+  DL: US
+  UA: US
+  AC: CA
+  JU: RS
+
+# Marketing codes used by carriers licensed in different countries.
+ambiguous:
+  U2: [GB, AT, CH]   # easyJet UK / easyJet Europe / easyJet Switzerland
+  EC: [AT]           # easyJet Europe (own code)

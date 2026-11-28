@@ -1,0 +1,27 @@
+id: eu/air_261_2004
+family: A
+kind: compensation
+label: "EC 261/2004 — flight delay, cancellation, denied boarding"
+source_urls:
+  - https://eur-lex.europa.eu/eli/reg/2004/261/oj
+  - https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm
+last_verified: 2026-11-28
+effective_until: null          # switch to the reformed regulation once it applies
+scope: "departure from EU_261_AREA, or arrival in EU_261_AREA on a Community carrier"
+delay:
+  threshold_min: 180            # compared with the actual arrival (door opening ≈ in-block)
+  borderline_low_min: 165       # 2h45 – 3h15: needs two agreeing sources
+  borderline_high_min: 195
+  runway_margin_min: 5          # added when only a runway (landing) time is known
+cancellation:
+  notice_days_lt: 14
+per_passenger: true
+currency: EUR
+amounts:                       # great-circle distance bands
+  - { max_km: 1500, amount: "250" }
+  - { max_km: 3500, amount: "400" }
+  - { max_km: null, amount: "600" }
+intra_eu_over_3500_amount: "400"
+exclusions:
+  - extraordinary_circumstances # flagged, never decided by code
+prescription_rule: fr/prescription

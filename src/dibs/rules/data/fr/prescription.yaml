@@ -1,0 +1,9 @@
+id: fr/prescription
+label: "Prescription de droit commun (action personnelle ou mobilière)"
+source_urls:
+  - https://www.legifrance.gouv.fr/   #  C. civ. art. 2224 — exact URL to fill in
+last_verified: 2026-11-28
+years: 5
+note: >
+  Applies when the claim is brought in France. For flights, the passenger may usually sue at the
+  place of departure or arrival (CJEU C-204/08 Rehder), which can change the limitation period.
