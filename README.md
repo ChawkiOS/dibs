@@ -1,5 +1,7 @@
 # dibs 💸
 
+[![tests](https://github.com/ChawkiOS/dibs/actions/workflows/tests.yml/badge.svg)](https://github.com/ChawkiOS/dibs/actions/workflows/tests.yml)
+
 **Find the money that should come back to you, from your own emails.**
 
 > 🇫🇷 *dibs lit tes emails (en local), repère l'argent qui devrait te revenir — indemnisations de vol, remboursements promis jamais arrivés, contrats résiliés encore facturés, fenêtres de résiliation sans frais — vérifie les faits, et prépare les courriers. Il n'envoie jamais rien à ta place. Premier pays couvert : la France.*
